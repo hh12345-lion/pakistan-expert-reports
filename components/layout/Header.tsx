@@ -10,7 +10,8 @@ const railLinks = [
   { href: "/#profiles", label: "Profiles" },
   { href: "/#reports", label: "Reports" },
   { href: "/#process", label: "Process" },
-  { href: "/#cpin", label: "CPIN" },
+  // { href: "/#cpin", label: "CPIN" }, the CPIN page is back
+  { href: "/cpin-country-guidance", label: "CPIN" },
   { href: "/faq", label: "Questions" },
   { href: "/blog", label: "Blog" },
 ] as const;

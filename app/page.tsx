@@ -3,12 +3,14 @@ import Link from "next/link";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { homepageGraph, websiteSchema } from "@/lib/schema";
 import { asylumProfiles } from "@/data/asylum-profiles";
+import { getProfilePage } from "@/data/profile-pages";
 import { services } from "@/data/services";
 import { createMetadata } from "@/lib/metadata";
 import { BRIEF_LABEL, BRIEF_PATH } from "@/lib/constants";
 
 export const metadata = createMetadata({
-  title: "Pakistan Expert Reports | Country Expert Witness & Asylum Tribunal Evidence",
+  // Was: "Pakistan Expert Reports | Country Expert Witness & Asylum Tribunal Evidence"
+  title: "Country Expert Report Pakistan | Pakistan Expert Reports",
   description:
     "Commission qualified Pakistan expert reports for immigration tribunals and asylum appeals. Serving solicitors and Legal Aid practitioners. Ahmadis, blasphemy, Shia Muslims, honour-based violence, LGBTQ+, and political persecution.",
   path: "/",
@@ -21,7 +23,9 @@ const pillars = [
   },
   {
     title: "CPIN-current citation",
-    body: "Experts engage March 2025 Ahmadis CPIN Version 6.0, July 2021 Shia Muslims CPIN, MN and Others [2012], and the live 2024-2025 Pakistan stack, including where the CPIN understates risk.",
+    // Was: "Experts engage March 2025 Ahmadis CPIN Version 6.0, July 2021 Shia Muslims CPIN, MN and Others [2012], and the live 2024-2025 Pakistan stack, including where the CPIN understates risk."
+    // The Shia Muslims CPIN was withdrawn on 24 April 2025.
+    body: "Experts work from the Pakistan notes now in force, including the September 2026 notes on protection and internal relocation, and from MN and Others [2012] as corrected by WA (Pakistan) [2019].",
   },
   {
     title: "Legal Aid compatible",
@@ -50,8 +54,10 @@ const processSteps = [
 
 const cpinRows = [
   { item: "Ahmadis CPIN", note: "March 2025 Version 6.0: state able, generally unwilling to protect." },
-  { item: "MN and Others [2012]", note: "Leading Ahmadi country guidance; still the UT framework." },
-  { item: "Shia Muslims CPIN", note: "July 2021: sectarian risk, Hazara Quetta, limited protection." },
+  { item: "MN and Others [2012]", note: "Leading Ahmadi country guidance, read with WA (Pakistan) [2019] EWCA Civ 302." },
+  // { item: "Shia Muslims CPIN", note: "July 2021: sectarian risk, Hazara Quetta, limited protection." }, withdrawn 24 April 2025
+  { item: "Protection and relocation CPINs", note: "September 2026: both said to be likely in general, so the appellant\u2019s own facts matter." },
+  { item: "Shia Muslims and Hazaras", note: "No current CPIN. The notes were withdrawn in April 2025 and April 2026." },
   { item: "s295-298 / s377 PPC", note: "Blasphemy death penalty under s295-C; LGBTQ+ criminalisation under s377." },
 ];
 
@@ -132,6 +138,14 @@ export default function HomePage() {
               <li key={p.slug} className="border-b border-[#CCD1C5] py-6">
                 <h3 className="font-display text-xl font-semibold text-[#191D18]">{p.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed">{p.content[0]}</p>
+                {getProfilePage(p.slug) ? (
+                  <Link
+                    href={`/asylum-profiles/${p.slug}`}
+                    className="mt-3 inline-block text-sm font-medium text-[#801F37] underline-offset-2 hover:underline"
+                  >
+                    {getProfilePage(p.slug)?.label}: the evidence
+                  </Link>
+                ) : null}
               </li>
             ))}
           </ul>
@@ -185,6 +199,10 @@ export default function HomePage() {
             typically goes beyond the CPIN extract.{" "}
             <Link href="/blog/what-solicitors-should-check-evidence-after-cpin-changes" className="font-medium text-[#801F37] underline-offset-2 hover:underline">
               What to check after the 2026 CPIN updates
+            </Link>{" "}
+            or see{" "}
+            <Link href="/cpin-country-guidance" className="font-medium text-[#801F37] underline-offset-2 hover:underline">
+              every current Pakistan CPIN
             </Link>
             .
           </p>

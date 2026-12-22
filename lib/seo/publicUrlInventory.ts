@@ -1,5 +1,6 @@
 import { SITE_URL } from "../constants";
 import { getAllBlogPosts } from "../blog";
+import { profilePages } from "../../data/profile-pages";
 
 export type PublicUrlEntry = {
   path: string;
@@ -12,6 +13,8 @@ export const APP_STATIC_PATHS: PublicUrlEntry[] = [
   { path: "/", priority: 1.0, changefreq: "weekly" },
   { path: "/faq", priority: 0.8, changefreq: "monthly" },
   { path: "/blog", priority: 0.85, changefreq: "weekly" },
+  { path: "/cpin-country-guidance", priority: 0.9, changefreq: "monthly" },
+  ...profilePages.map((p) => ({ path: `/asylum-profiles/${p.slug}`, priority: 0.8, changefreq: "monthly" as const })),
 ];
 
 export const NON_INDEXABLE_PATHS = [
