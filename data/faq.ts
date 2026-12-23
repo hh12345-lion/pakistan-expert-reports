@@ -4,7 +4,8 @@ export const faqs: FAQ[] = [
   {
     question: "What is a Pakistan expert report?",
     answer:
-      "A Pakistan expert report is an independent country condition report prepared by a qualified specialist for immigration tribunals and asylum appeals. It provides objective evidence on persecution risk, state protection, internal relocation, and profile-specific country conditions for Ahmadis, blasphemy accusees, Shia Muslims, women fleeing honour-based violence, LGBTQ+ claimants, political dissidents, and religious minorities. Reports comply with Immigration Tribunal Practice Direction paragraph 10.",
+      // Replaced 23 Dec 2026: "A Pakistan expert report is an independent country condition report prepared by a qualified specialist for immigration tribunals and asylum appeals. It provides objective evidence on persecution risk, state protection, internal relocation, and profile-specific country conditions for Ahmadis, blasphemy accusees, Shia Muslims, women fleeing honour-based violence, LGBTQ+ claimants, political dissidents, and religious minorities. Reports comply with Immigration Tribunal Practice Direction paragraph 10.",
+      "A Pakistan expert report is an independent country condition report prepared by a qualified specialist for immigration tribunals and asylum appeals. It provides objective evidence on persecution risk, state protection, internal relocation, and profile-specific country conditions for Ahmadis, blasphemy accusees, Shia Muslims, women fleeing honour-based violence, LGBTQ+ claimants, political dissidents, and religious minorities. Reports comply with section 9 of the First-tier Tribunal Practice Direction of 1 November 2024.",
   },
   {
     question: "What is MN and Others (Ahmadis) [2012]?",

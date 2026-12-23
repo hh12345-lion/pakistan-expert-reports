@@ -40,8 +40,10 @@ export const guides: Guide[] = [
       {
         heading: "Expert Report Structure for Ahmadi Claims",
         content: [
-          "Ahmadi expert reports should follow Immigration Tribunal Practice Direction paragraph 10: expert qualifications, methodology, sources cited, specific conclusions on risk and state protection, and a declaration of independence. Reports must comply with the Adam Pipe October 2025 guide on expert reports in the immigration tribunal.",
-          "Reports should cross-reference the March 2025 CPIN and MN and Others [2012], identify where the appellant's circumstances differ from general CPIN positions, and address internal relocation feasibility for visible Ahmadis. Reports that merely restate CPIN content without independent analysis fail the standard identified in the Adam Pipe guide.",
+          // Replaced 23 Dec 2026: "Ahmadi expert reports should follow Immigration Tribunal Practice Direction paragraph 10: expert qualifications, methodology, sources cited, specific conclusions on risk and state protection, and a declaration of independence. Reports must comply with the Adam Pipe October 2025 guide on expert reports in the immigration tribunal.",
+          "Ahmadi expert reports should follow section 9 of the First-tier Tribunal Practice Direction of 1 November 2024: expert qualifications, sources relied on, a summary of conclusions, a statement of duty to the tribunal and a statement of truth, within 20 pages. They should also explain the method used and give specific conclusions on risk and state protection. The Adam Pipe October 2025 guide is a useful summary of the rules.",
+          // Replaced 23 Dec 2026: "Reports should cross-reference the March 2025 CPIN and MN and Others [2012], identify where the appellant's circumstances differ from general CPIN positions, and address internal relocation feasibility for visible Ahmadis. Reports that merely restate CPIN content without independent analysis fail the standard identified in the Adam Pipe guide.",
+          "Reports should cross-reference the March 2025 CPIN and MN and Others [2012], identify where the appellant's circumstances differ from general CPIN positions, and address internal relocation feasibility for visible Ahmadis. Reports that merely restate CPIN content without independent analysis add little for the tribunal.",
         ],
       },
     ],
@@ -79,7 +81,8 @@ export const guides: Guide[] = [
         heading: "State Protection and Expert Analysis Approach",
         content: [
           "State protection for blasphemy accusees is limited by police complicity, judicial reluctance, and the broader culture of impunity for anti-blasphemy violence. The March 2025 Ahmadis CPIN confirms that courts do not apply correct standards in blasphemy cases and judges fear retribution.",
-          "Expert reports apply a structured methodology: identify the accusation context, assess mob violence risk, analyse police and judicial response, evaluate acquittal protection value, and conclude on real risk on return with OSCOLA-cited sources. Reports must comply with Practice Direction paragraph 10 and the Adam Pipe October 2025 guide.",
+          // Replaced 23 Dec 2026: "Expert reports apply a structured methodology: identify the accusation context, assess mob violence risk, analyse police and judicial response, evaluate acquittal protection value, and conclude on real risk on return with OSCOLA-cited sources. Reports must comply with Practice Direction paragraph 10 and the Adam Pipe October 2025 guide.",
+          "Expert reports apply a structured methodology: identify the accusation context, assess mob violence risk, analyse police and judicial response, evaluate acquittal protection value, and conclude on real risk on return with OSCOLA-cited sources. Reports must comply with section 9 of the First-tier Tribunal Practice Direction of 1 November 2024.",
         ],
       },
     ],
@@ -110,14 +113,16 @@ export const guides: Guide[] = [
         heading: "The Expert Role Beyond the CPIN",
         content: [
           "An expert report does not simply reproduce CPIN content. The expert's role is to provide independent, objective analysis of whether the appellant's specific profile creates a real risk, applying current field research and source citations beyond the CPIN.",
-          "Reports that merely restate CPIN findings without independent analysis are a red flag identified in the Adam Pipe October 2025 guide on expert reports in the immigration tribunal. Experts must address the individual factual matrix, not generic country summaries.",
+          // Replaced 23 Dec 2026: "Reports that merely restate CPIN findings without independent analysis are a red flag identified in the Adam Pipe October 2025 guide on expert reports in the immigration tribunal. Experts must address the individual factual matrix, not generic country summaries.",
+          "Reports that merely restate CPIN findings without independent analysis add little for the tribunal. Experts must address the individual factual matrix, not generic country summaries.",
         ],
       },
       {
         heading: "Challenging CPIN Findings",
         content: [
           "CPINs can be challenged with field research, updated country evidence, NGO reports, and profile-specific analysis. Common challenge areas include actors of protection (state able but unwilling for Ahmadis and blasphemy accusees), internal relocation for women fleeing honour violence, and political persecution risk for PTI supporters.",
-          "Expert reports supporting CPIN challenges must cite sources to OSCOLA standards and address the Immigration Tribunal Practice Direction paragraph 10 requirements for expert evidence. Legal Aid prior authority is required before instruction in most asylum proceedings.",
+          // Replaced 23 Dec 2026: "Expert reports supporting CPIN challenges must cite sources to OSCOLA standards and address the Immigration Tribunal Practice Direction paragraph 10 requirements for expert evidence. Legal Aid prior authority is required before instruction in most asylum proceedings.",
+          "Expert reports supporting CPIN challenges must cite sources to OSCOLA standards and meet the requirements for expert evidence in section 9 of the First-tier Tribunal Practice Direction. Legal Aid prior authority is required before instruction in most asylum proceedings.",
         ],
       },
     ],
@@ -193,7 +198,8 @@ export const guides: Guide[] = [
         heading: "Current Conditions 2025 to 2026",
         content: [
           "Expert reports on political persecution must reflect current conditions in 2025 to 2026, not outdated pre-2023 analysis. The political environment continues to evolve, and fresh claim and appeal cases require updated country evidence addressing the current crackdown context.",
-          "Reports should follow Immigration Tribunal Practice Direction paragraph 10, comply with the Adam Pipe October 2025 guide, and provide profile-specific conclusions on risk on return, state protection, and internal relocation for the individual appellant.",
+          // Replaced 23 Dec 2026: "Reports should follow Immigration Tribunal Practice Direction paragraph 10, comply with the Adam Pipe October 2025 guide, and provide profile-specific conclusions on risk on return, state protection, and internal relocation for the individual appellant.",
+          "Reports should follow section 9 of the First-tier Tribunal Practice Direction of 1 November 2024 and provide profile-specific conclusions on risk on return, state protection, and internal relocation for the individual appellant.",
         ],
       },
     ],
@@ -209,8 +215,10 @@ export const guides: Guide[] = [
       {
         heading: "The Adam Pipe October 2025 Guide",
         content: [
-          "Adam Pipe's Expert Reports in the Immigration Tribunal guide (October 2025, No.8 Chambers) sets out key requirements for expert evidence in immigration proceedings. Reports must be the independent product of the expert, address matters within expertise, cite sources, and comply with Practice Direction requirements.",
-          "Reports that simply reproduce CPIN content without independent analysis fail to meet the standard identified in the guide. Pakistan expert reports must address the individual factual matrix with profile-specific and locality-specific analysis.",
+          // Replaced 23 Dec 2026: "Adam Pipe's Expert Reports in the Immigration Tribunal guide (October 2025, No.8 Chambers) sets out key requirements for expert evidence in immigration proceedings. Reports must be the independent product of the expert, address matters within expertise, cite sources, and comply with Practice Direction requirements.",
+          "Adam Pipe's guide, Expert Reports in the Immigration Tribunal (October 2025, No.8 Chambers), sets out section 9 of the First-tier Tribunal Practice Direction alongside the leading cases on expert evidence. It is not issued by the tribunal, but it is a useful reference when drafting a letter of instruction. Reports must be the independent product of the expert, address matters within expertise, and cite sources.",
+          // Replaced 23 Dec 2026: "Reports that simply reproduce CPIN content without independent analysis fail to meet the standard identified in the guide. Pakistan expert reports must address the individual factual matrix with profile-specific and locality-specific analysis.",
+          "Reports that simply reproduce CPIN content without independent analysis add little for the tribunal. Pakistan expert reports must address the individual factual matrix with profile-specific and locality-specific analysis.",
         ],
       },
       {

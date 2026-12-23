@@ -44,7 +44,8 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "Expert Report",
     definition:
-      "An independent country condition report prepared by a qualified specialist for immigration tribunals, addressing profile-specific risk, state protection, internal relocation, and current CPIN positions under Immigration Tribunal Practice Direction paragraph 10.",
+      // Replaced 23 Dec 2026: "An independent country condition report prepared by a qualified specialist for immigration tribunals, addressing profile-specific risk, state protection, internal relocation, and current CPIN positions under Immigration Tribunal Practice Direction paragraph 10.",
+      "An independent country condition report prepared by a qualified specialist for immigration tribunals, addressing profile-specific risk, state protection, internal relocation, and current CPIN positions, and following section 9 of the First-tier Tribunal Practice Direction of 1 November 2024.",
     link: "/what-is-a-pakistan-expert-report",
   },
   {
@@ -176,7 +177,8 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "Immigration Tribunal Practice Direction",
     definition:
-      "The tribunal's procedural rules for immigration and asylum cases. Paragraph 10 sets out what is required of experts, including independence.",
+      // Replaced 23 Dec 2026: "The tribunal's procedural rules for immigration and asylum cases. Paragraph 10 sets out what is required of experts, including independence.",
+      "The tribunal's procedural rules for immigration and asylum cases. In the First-tier Tribunal, section 9 of the Practice Direction of 1 November 2024 sets out what is required of experts and their reports.",
     link: "/qualifications",
   },
   {

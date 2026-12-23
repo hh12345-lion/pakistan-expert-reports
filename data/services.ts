@@ -31,7 +31,8 @@ export const services: Service[] = [
       "Pakistan country reports for tribunals, written to CPR Part 35: police and court protection, relocation to Karachi, Lahore or Islamabad, and the appellant's own risk profile.",
     content: [
       "Most Pakistani refusal letters turn on two arguments: that the police will protect the appellant, and that they could move to a large city. A country condition report tests both against what the evidence shows for someone with the appellant's profile.",
-      "Each report works from the facts of the case and draws on the Pakistan CPINs, UNHCR material, field research and, where relevant, MN and Others (Ahmadis) [2012] UKUT 00389. Reports meet paragraph 10 of the Immigration Tribunal Practice Direction.",
+      // Replaced 23 Dec 2026: "Each report works from the facts of the case and draws on the Pakistan CPINs, UNHCR material, field research and, where relevant, MN and Others (Ahmadis) [2012] UKUT 00389. Reports meet paragraph 10 of the Immigration Tribunal Practice Direction.",
+      "Each report works from the facts of the case and draws on the Pakistan CPINs, UNHCR material, field research and, where relevant, MN and Others (Ahmadis) [2012] UKUT 00389. Reports meet section 9 of the First-tier Tribunal Practice Direction of 1 November 2024.",
     ],
     relatedHref: "/asylum-profiles/actors-of-protection-pakistan",
     methodology: [

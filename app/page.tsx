@@ -19,7 +19,8 @@ export const metadata = createMetadata({
 const pillars = [
   {
     title: "Practice Direction compliant",
-    body: "Each Pakistan report is independent, cites its sources and gives reasons for every opinion, as paragraph 10 of the Immigration Tribunal Practice Direction and CPR Part 35 require.",
+    // Replaced 23 Dec 2026: body: "Each Pakistan report is independent, cites its sources and gives reasons for every opinion, as paragraph 10 of the Immigration Tribunal Practice Direction and CPR Part 35 require.",
+    body: "Each Pakistan report is independent, cites its sources and gives reasons for every opinion, as section 9 of the First-tier Tribunal Practice Direction and CPR Part 35 require.",
   },
   {
     title: "CPIN-current citation",
